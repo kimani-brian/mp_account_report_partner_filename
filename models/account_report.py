@@ -8,6 +8,8 @@ REPORT_TYPE_BY_XMLID = {
     'account_reports.partner_ledger_report': 'partner-ledger',
     'account_reports.customer_statement_report': 'customer-statement',
     'account_reports.followup_report': 'follow-up-report',
+    'account_reports.aged_receivable_report': 'aged-receivable',
+    'account_reports.aged_payable_report': 'aged-payable',
 }
 
 

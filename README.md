@@ -1,13 +1,15 @@
 # mp_account_report_partner_filename
 
 Odoo 18 module that adds the selected customer name and report type to downloaded
-Partner Ledger report filenames.
+partner report filenames.
 
 ## Reports covered
 
 - Partner Ledger
 - Customer Statement
 - Follow-Up Report
+- Aged Receivable
+- Aged Payable
 
 ## Filename examples
 
@@ -18,6 +20,8 @@ For a partner named `ABCIS LTD`:
 | Partner Ledger | `ABCIS-LTD-partner-ledger.pdf` |
 | Customer Statement | `ABCIS-LTD-customer-statement.pdf` |
 | Follow-Up Report | `ABCIS-LTD-follow-up-report.pdf` |
+| Aged Receivable | `ABCIS-LTD-aged-receivable.pdf` |
+| Aged Payable | `ABCIS-LTD-aged-payable.pdf` |
 
 The extension follows the export type (PDF, XLSX, etc.).
 
